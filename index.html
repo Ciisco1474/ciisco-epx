@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CIISCO EPX CRAFTS - craft and art supplies">
+  <title>CIISCO EPX CRAFTS | Craft Supplies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C</span>
+      <span><strong>CIISCO EPX CRAFTS</strong><small>Everything for your creative world</small></span>
+    </a>
+    <button class="cart-link" id="header-cart" type="button" aria-label="Open shopping cart">
+      🛒 Cart <span id="cart-count" class="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">CREATE • DESIGN • INSPIRE</p>
+      <h1>Your creativity starts here.</h1>
+      <p>Shop art and craft supplies, from colourful pigments to resin and moulds.</p>
+      <a class="hero-button" href="#shop-categories">Explore categories</a>
+    </section>
+
+    <section class="shop-layout" id="shop-categories">
+      <aside class="category-sidebar">
+        <h2>Shop categories</h2>
+        <nav id="category-nav" aria-label="Product categories"></nav>
+      </aside>
+
+      <section class="product-area">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2 id="category-title">All products</h2>
+            <p id="category-description">Choose a category to explore the collection.</p>
+          </div>
+          <label class="search-wrap">
+            <span class="sr-only">Search products</span>
+            <input id="product-search" type="search" placeholder="Search products...">
+          </label>
+        </div>
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <section class="cart-section" id="cart-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR SELECTION</p>
+          <h2>Your shopping cart</h2>
+          <p>Review quantities and your order total.</p>
+        </div>
+      </div>
+      <div id="cart-content"></div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>CIISCO EPX CRAFTS</strong>
+    <p>Thank you for supporting creativity.</p>
+    <small>Product prices and availability should be confirmed by the shop before payment.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
